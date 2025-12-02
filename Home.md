@@ -10,3 +10,5 @@ Losers are thrown out by the Orc bouncer
 Mobile
 9:16
 280 x 470
+Card Size
+80:112
